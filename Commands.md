@@ -2,35 +2,35 @@
 
 > Commands can be executed via Discord or In-Game Team Chat. To be able to run Slash Commands in Discord, you need to be part of the designated Discord Role for the bot. If no role is set for the bot then everyone should be able to use the Slash Commands by default. To be able to run In-Game Commands, you need to be in the same In-Game Team as the hoster. In-Game Commands can only be run from Team Chat, not global chat. You can also run In-Game commands from the Discord Text-Channel `commands`.
 
-- [Discord Slash Commands](commands.md#discord-slash-commands)
-- [In-Game Commands](commands.md#in-game-commands)
+- [Discord Slash Commands](commands#discord-slash-commands)
+- [In-Game Commands](commands#in-game-commands)
 
 # Discord Slash Commands
 
 Slash Command | Description
 ------------- | -----------
-[**/alarm**](commands.md#alarm) | Operations on Smart Alarms.
-[**/alias**](commands.md#alias) | Create an alias for a command/sequence of characters.
-[**/blacklist**](commands.md#blacklist) | Blacklist a user from using the bot.
-[**/cctv**](commands.md#cctv) | Posts CCTV codes for a monument.
-[**/craft**](commands.md#craft) | Display the cost to craft an item.
-[**/credentials**](commands.md#credentials) | Set/Clear the Credentials for the user account.
-[**/decay**](commands.md#decay) | Display the decay time of an item.
-[**/help**](commands.md#help) | Display help message.
-[**/item**](commands.md#item) | Get the details of an item.
-[**/leader**](commands.md#leader) | Give or take the leadership from/to a team member.
-[**/map**](commands.md#map) | Get the currently connected server map image.
-[**/market**](commands.md#market) | Operations for In-Game Vending Machines.
-[**/players**](commands.md#players) | Get player/players information based on battlemetrics.
-[**/recycle**](commands.md#recycle) | Display the output of recycling an item.
-[**/research**](commands.md#research) | Display the cost to research an item.
-[**/reset**](commands.md#reset) | Reset Discord channels.
-[**/role**](commands.md#role) | Set/Clear a specific role that will be able to see the rustplusplus category content.
-[**/storagemonitor**](commands.md#storagemonitors) | Operations on Storage Monitors.
-[**/switch**](commands.md#switch) | Operations on Smart Switches.
-[**/upkeep**](commands.md#upkeep) | Get the upkeep cost of an item.
-[**/uptime**](commands.md#uptime) | Display uptime of the bot and server.
-[**/voice**](commands.md#voice) | Operations on Voice Feature.
+[**/alarm**](commands#alarm) | Operations on Smart Alarms.
+[**/alias**](commands#alias) | Create an alias for a command/sequence of characters.
+[**/blacklist**](commands#blacklist) | Blacklist a user from using the bot.
+[**/cctv**](commands#cctv) | Posts CCTV codes for a monument.
+[**/craft**](commands#craft) | Display the cost to craft an item.
+[**/credentials**](commands#credentials) | Set/Clear the Credentials for the user account.
+[**/decay**](commands#decay) | Display the decay time of an item.
+[**/help**](commands#help) | Display help message.
+[**/item**](commands#item) | Get the details of an item.
+[**/leader**](commands#leader) | Give or take the leadership from/to a team member.
+[**/map**](commands#map) | Get the currently connected server map image.
+[**/market**](commands#market) | Operations for In-Game Vending Machines.
+[**/players**](commands#players) | Get player/players information based on battlemetrics.
+[**/recycle**](commands#recycle) | Display the output of recycling an item.
+[**/research**](commands#research) | Display the cost to research an item.
+[**/reset**](commands#reset) | Reset Discord channels.
+[**/role**](commands#role) | Set/Clear a specific role that will be able to see the rustplusplus category content.
+[**/storagemonitor**](commands#storagemonitors) | Operations on Storage Monitors.
+[**/switch**](commands#switch) | Operations on Smart Switches.
+[**/upkeep**](commands#upkeep) | Get the upkeep cost of an item.
+[**/uptime**](commands#uptime) | Display uptime of the bot and server.
+[**/voice**](commands#voice) | Operations on Voice Feature.
 
 
 ## **/alarm**
@@ -345,43 +345,43 @@ Subcommand | Options | Description | Required
 
 In-Game Command | Description
 --------------- | -----------
-[**afk**](commands.md#afk) | Get the currently afk players in your team.
-[**alive**](commands.md#alive) | Get the player with the longest time alive.
-[**cargo**](commands.md#cargo) | Get information about CargoShip (Location, time till enters egress stage, time since last on map).
-[**chinook**](commands.md#chinook) | Get information about Chinook 47 (Location, time since last on map).
-[**connection/connections**](commands.md#connectionconnections) | Get recent connection events.
-[**craft**](commands.md#craft-ingame) | Display the cost to craft an item.
-[**death/deaths**](commands.md#deathdeaths) | Get recent death events.
-[**decay**](commands.md#decay-ingame) | Display the decay time of an item.
-[**events**](commands.md#events) | Get recent events.
-[**heli**](commands.md#heli) | Get information about Patrol Helicopter (Location, time since last downed, time since last on map).
-[**large**](commands.md#large) | Get information about Large Oil Rig (Time till crate unlocks, time since last trigger).
-[**leader**](commands.md#leader-1) | Give/Take the Team Leadership.
-[**marker**](commands.md#marker) | Set custom markers anywhere on the map.
-[**market**](commands.md#market-ingame) | Search for items in vending machines or subscribe/unsubscribe to items.
-[**mute**](commands.md#mute) | Mute the bot from the In-Game Team Chat.
-[**note/notes**](commands.md#notenotes) | Create notes about meaningful things.
-[**offline**](commands.md#offline) | Get the currently offline players in your team.
-[**online**](commands.md#online) | Get the currently online players in your team.
-[**player/players**](commands.md#playerplayers) | Get the names and playtime of the currently online players on the server (Based on Battlemetrics).
-[**pop**](commands.md#pop) | Get the current population of the server including queue size and max population.
-[**prox**](commands.md#prox) | Get the distance to the three closest teammates.
-[**recycle**](commands.md#recycle-ingame) | Display the output of recycling an item.
-[**research**](commands.md#research-ingame) | Display the cost to research an item.
-[**send**](commands.md#send) | Send a message to a discord user.
-[**small**](commands.md#small) | Get information about Small Oil Rig (Time till crate unlocks, time since last trigger).
-[**steamid**](commands.md#steamid) | Get the steamid of a teammate.
-[**team**](commands.md#team) | Get the names of all members in the team.
-[**time**](commands.md#time) | Get the current time In-Game and time till day/night.
-[**timer**](commands.md#timer) | Set custom timers that will notify whenever the timer have expired.
-[**tr**](commands.md#tr) | Translate a text to another language.
-[**trf**](commands.md#trf) | Translate a text from one language to another.
-[**tts**](commands.md#tts) | Send a Text-To-Speech message to the Discord teamchat channel.
-[**unmute**](commands.md#unmute) | Unmute the bot from the In-Game Team Chat.
-[**upkeep**](commands.md#upkeep) | Get the upkeep time of all connected tool cupboard monitors.
-[**uptime**](commands.md#uptime-ingame) | Display uptime of the bot and server.
-[**vendor**](commands.md#vendor) | Get information about the Traveling Vendor (Current Location, Time since last vendor)
-[**wipe**](commands.md#wipe) | Get the time since it was wiped.
+[**afk**](commands#afk) | Get the currently afk players in your team.
+[**alive**](commands#alive) | Get the player with the longest time alive.
+[**cargo**](commands#cargo) | Get information about CargoShip (Location, time till enters egress stage, time since last on map).
+[**chinook**](commands#chinook) | Get information about Chinook 47 (Location, time since last on map).
+[**connection/connections**](commands#connectionconnections) | Get recent connection events.
+[**craft**](commands#craft-ingame) | Display the cost to craft an item.
+[**death/deaths**](commands#deathdeaths) | Get recent death events.
+[**decay**](commands#decay-ingame) | Display the decay time of an item.
+[**events**](commands#events) | Get recent events.
+[**heli**](commands#heli) | Get information about Patrol Helicopter (Location, time since last downed, time since last on map).
+[**large**](commands#large) | Get information about Large Oil Rig (Time till crate unlocks, time since last trigger).
+[**leader**](commands#leader-1) | Give/Take the Team Leadership.
+[**marker**](commands#marker) | Set custom markers anywhere on the map.
+[**market**](commands#market-ingame) | Search for items in vending machines or subscribe/unsubscribe to items.
+[**mute**](commands#mute) | Mute the bot from the In-Game Team Chat.
+[**note/notes**](commands#notenotes) | Create notes about meaningful things.
+[**offline**](commands#offline) | Get the currently offline players in your team.
+[**online**](commands#online) | Get the currently online players in your team.
+[**player/players**](commands#playerplayers) | Get the names and playtime of the currently online players on the server (Based on Battlemetrics).
+[**pop**](commands#pop) | Get the current population of the server including queue size and max population.
+[**prox**](commands#prox) | Get the distance to the three closest teammates.
+[**recycle**](commands#recycle-ingame) | Display the output of recycling an item.
+[**research**](commands#research-ingame) | Display the cost to research an item.
+[**send**](commands#send) | Send a message to a discord user.
+[**small**](commands#small) | Get information about Small Oil Rig (Time till crate unlocks, time since last trigger).
+[**steamid**](commands#steamid) | Get the steamid of a teammate.
+[**team**](commands#team) | Get the names of all members in the team.
+[**time**](commands#time) | Get the current time In-Game and time till day/night.
+[**timer**](commands#timer) | Set custom timers that will notify whenever the timer have expired.
+[**tr**](commands#tr) | Translate a text to another language.
+[**trf**](commands#trf) | Translate a text from one language to another.
+[**tts**](commands#tts) | Send a Text-To-Speech message to the Discord teamchat channel.
+[**unmute**](commands#unmute) | Unmute the bot from the In-Game Team Chat.
+[**upkeep**](commands#upkeep) | Get the upkeep time of all connected tool cupboard monitors.
+[**uptime**](commands#uptime-ingame) | Display uptime of the bot and server.
+[**vendor**](commands#vendor) | Get information about the Traveling Vendor (Current Location, Time since last vendor)
+[**wipe**](commands#wipe) | Get the time since it was wiped.
 
 
 
