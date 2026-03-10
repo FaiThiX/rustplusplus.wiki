@@ -3,9 +3,9 @@
 ## Table of Contents
 
 * [**Installation**](Installation)
-* [**Discord Bot Setup**](discord_bot_setup.md)
-* [**Credentials**](credentials.md) OR [**Credentials(WebVersion)**](credentials_web_version.md)
-* [**Pair & Connect Server**](pair_and_connect_to_server.md)
-* [**Commands**](commands.md)
-* [**Discord Text Channels**](discord_text_channels.md)
-* [**Smart Devices**](smart_devices.md)
+* [**Discord Bot Setup**](Discord Bot Setup)
+* [**Credentials**](credentials) OR [**Credentials(WebVersion)**](Credentials(WebVersion))
+* [**Pair & Connect Server**](Pair & Connect Server)
+* [**Commands**](Commands)
+* [**Discord Text Channels**](Discord Text Channels)
+* [**Smart Devices**](Smart Devices)
